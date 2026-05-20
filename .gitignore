@@ -1,0 +1,67 @@
+# OSX
+.DS_Store
+
+# Xcode
+build/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata
+*.xccheckout
+*.moved-aside
+DerivedData
+*.hmap
+*.ipa
+*.xcuserstate
+ios/.xcode.env.local
+
+# Android/IntelliJ
+build/
+.idea
+.gradle
+local.properties
+*.iml
+*.hprof
+.cxx
+*.keystore
+!debug.keystore
+
+# Gradle distribution (large files, downloaded automatically)
+android/gradle/wrapper/gradle-*/
+android/gradle-*/
+android/.gradle/
+*.zip
+*.tar
+
+# node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Bundle artifact
+android/app/src/main/assets/index.android.bundle
+android/app/src/main/assets/index.android.bundle.map
+
+# CocoaPods
+/ios/Pods/
+
+# Ruby gem lock file
+/ios/Gemfile.lock
+
+# Temporary files created by Metro
+.metro-health-check*
+
+# testing
+/coverage
+
+# Yarn
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
